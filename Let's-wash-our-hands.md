@@ -1,0 +1,3 @@
+1847 Ignác Semmelweis demonstrated Puerperal fever is a disease transferred from one body to another by the contact that doctors and students had first with the deceased women and immediately afterwards with the pregnant women to visit.
+To demonstrate this, Semmelweis put in place a trivial rule: all those who entered into the room are obliged to wash their hands with a solution of calcium chloride. To this he added the provision that for all women giving birth, dirty sheets should be changed for clean ones.
+The facts immediately proved him right. It took many years before the discovery of Semmelweis was accepted and applied in a generalized manner, as the demonstration of the bacterial contamination was given by Pasteur later in 1864. 
